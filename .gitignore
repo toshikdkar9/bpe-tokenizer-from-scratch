@@ -1,0 +1,58 @@
+# ===================
+# NOTES (Keep Private)
+# ===================
+Tokenization_Notes.md
+Tokenization.pdf
+*.pdf
+
+# ===================
+# Jupyter Checkpoints
+# ===================
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# ===================
+# Python
+# ===================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+
+# ===================
+# IDE
+# ===================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===================
+# OS
+# ===================
+.DS_Store
+Thumbs.db
+
+# ===================
+# Trained Models (Large)
+# ===================
+my_trained_tokenizer/
+trained_tokenizer/
+test_tokenizer/
+
+# ===================
+# Old/Duplicate Notebooks
+# ===================
+Week2_Special_Tokens_and_Comparison.ipynb
+test.ipynb
+
+# ===================
+# Data Files (Too Large)
+# ===================
+# Uncomment if you don't want to commit the book
+# Autobiography of a Yogi.txt
