@@ -6,6 +6,12 @@ Tokenization.pdf
 *.pdf
 
 # ===================
+# Posts & Articles (Drafts)
+# ===================
+linkedin_post.txt
+medium_article.txt
+
+# ===================
 # Jupyter Checkpoints
 # ===================
 .ipynb_checkpoints/
@@ -44,15 +50,3 @@ Thumbs.db
 my_trained_tokenizer/
 trained_tokenizer/
 test_tokenizer/
-
-# ===================
-# Old/Duplicate Notebooks
-# ===================
-Week2_Special_Tokens_and_Comparison.ipynb
-test.ipynb
-
-# ===================
-# Data Files (Too Large)
-# ===================
-# Uncomment if you don't want to commit the book
-# Autobiography of a Yogi.txt

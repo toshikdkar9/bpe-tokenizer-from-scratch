@@ -1,6 +1,10 @@
 # BPE Tokenizer from Scratch
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://bpe-tokenizer-from-scratch-fdmp2rvpl2jxo7jdvwat9w.streamlit.app/)
+
 A complete Byte Pair Encoding (BPE) tokenizer implementation built from first principles to deeply understand how LLM tokenization works.
+
+**🚀 [Live Demo](https://bpe-tokenizer-from-scratch-fdmp2rvpl2jxo7jdvwat9w.streamlit.app/)**
 
 ## Why This Project?
 
